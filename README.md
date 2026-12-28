@@ -1,3 +1,5 @@
+[English version](README.en.md)
+
 # de-robotize-ru
 
 ![de-robotize-ru: скилл для русских текстов и линтер mtlint](assets/banners/banner-stack.svg)
